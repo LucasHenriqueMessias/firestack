@@ -35,18 +35,17 @@ const HomePage = () => {
                             <span className="h-full w-full blur-md absolute bottom-0 inset-x-0 bg-gradient-to-tr from-primary/40"></span>
                             <span className="z-10 py-0.5 text-sm text-neutral-100 flex items-center justify-center gap-1.5">
                                 <Image src="/icons/sparkles-dark.svg" alt="✨" width={24} height={24} className="w-4 h-4" />
-                                Inovação Digital YamiDev
+                                Inovação Digital Firestack
                                 <ChevronRight className="w-4 h-4" />
                             </span>
                         </button>
 
                         <div className="flex flex-col items-center mt-8 max-w-3xl w-11/12 md:w-full">
-                            <h1 className="text-4xl md:text-6xl lg:textxl md:!leading-snug font-semibold text-center bg-clip-text bg-gradient-to-b from-gray-50 to-gray-50 text-transparent">
-                                Transforme seu negócio com soluções digitais completas
+                            <h1 className="text-4xl md:text-6xl lg:text-5xl md:!leading-snug font-semibold text-center bg-clip-text bg-gradient-to-b from-gray-50 to-gray-50 text-transparent">
+                                Nós compramos o seu tempo de volta e colocamos leads qualificados no seu WhatsApp.
                             </h1>
                             <p className="text-base md:text-lg text-foreground/80 mt-6 text-center">
-                                Landing Pages profissionais, CRM inteligente e ferramentas de coleta de leads. 
-                                Tudo que você precisa para dominar o mercado digital.
+                                Pare de perder horas com o operacional ou quebrando a cabeça com tecnologia. A Firestack conecta um framework pronto de presença digital, automação e CRM para o seu negócio vender no piloto automático.
                             </p>
                             <div className="hidden md:flex relative items-center justify-center mt-8 md:mt-12 w-full">
                                 <HeroButton 
@@ -130,7 +129,7 @@ const HomePage = () => {
                             Descubra nossos recursos poderosos
                         </h2>
                         <p className="text-muted-foreground mt-6">
-                            YamiDev oferece uma gama completa de recursos para acelerar seu crescimento digital
+                            Firestack oferece uma gama completa de recursos para acelerar seu crescimento digital
                         </p>
                     </div>
                 </Container>
@@ -175,7 +174,7 @@ const HomePage = () => {
                     </div>
                 </Container>
                 <Container className="flex items-center justify-center">
-                    <div className="grid grid-cols-1 lg:grid-cols-3 gap-5 w-full md:gap-8 py-10 md:py-20 flex-wrap max-w-6xl">
+                    <div className="grid grid-cols-1 lg:grid-cols-2 gap-5 w-full md:gap-8 py-10 md:py-20 flex-wrap max-w-4xl">
                         {/* Landing Pages */}
                         <Card className="flex flex-col w-full border-neutral-700 border-2 border-primary">
                             <CardHeader className="border-b border-border">
@@ -203,11 +202,11 @@ const HomePage = () => {
                                 </div>
                                 <div className="flex items-center gap-2">
                                     <Zap className="w-4 h-4 fill-primary text-primary" />
-                                    <p>Design responsivo e moderno</p>
+                                    <p>Conexão nativa com a nossa central de leads no Firestore</p>
                                 </div>
                                 <div className="flex items-center gap-2">
                                     <Zap className="w-4 h-4 fill-primary text-primary" />
-                                    <p>Hospedagem premium incluída</p>
+                                    <p>Otimização extrema de velocidade e performance (Hospedagem em nuvem Firebase)</p>
                                 </div>
                                 <div className="flex items-center gap-2">
                                     <Zap className="w-4 h-4 fill-primary text-primary" />
@@ -215,31 +214,31 @@ const HomePage = () => {
                                 </div>
                                 <div className="flex items-center gap-2">
                                     <Zap className="w-4 h-4 fill-primary text-primary" />
-                                    <p>Otimização para conversão</p>
+                                    <p>Design responsivo e focado em conversão</p>
                                 </div>
                                 <div className="flex items-center gap-2">
                                     <Zap className="w-4 h-4 fill-primary text-primary" />
-                                    <p>Suporte técnico incluído</p>
+                                    <p>Suporte técnico incluso</p>
                                 </div>
                             </CardContent>
                             <CardFooter className="mt-auto">
                                 <PricingButton
                                     planName="Landing Pages"
-                                    href="https://wa.me/5515991615085?text=Olá! Tenho interesse no plano Landing Pages"
+                                    href="#contato"
                                     className="w-full text-center text-primary-foreground bg-primary p-2 rounded-md text-sm font-medium hover:bg-primary/90 transition-colors"
                                 >
                                     Começar Agora
                                 </PricingButton>
                             </CardFooter>
                         </Card>
-
+ 
                         {/* LeadConverter CRM */}
                         <Card className="flex flex-col w-full border-neutral-700">
                             <CardHeader className="border-b border-border">
                                 <span className="text-muted-foreground">CRM ENTERPRISE</span>
                                 <CardTitle className="text-muted-foreground text-2xl">LeadConverter</CardTitle>
                                 <CardDescription>
-                                    Sistema completo de gestão de leads e vendas
+                                    O próximo passo para automações avançadas de acompanhamento (follow-up) e múltiplos usuários integrados para quando o negócio escalar.
                                 </CardDescription>
                             </CardHeader>
                             <CardContent className="pt-6 space-y-3">
@@ -275,57 +274,7 @@ const HomePage = () => {
                             <CardFooter className="mt-auto">
                                 <PricingButton
                                     planName="LeadConverter"
-                                    href="https://wa.me/5515991615085?text=Olá! Tenho interesse no LeadConverter CRM"
-                                    className="w-full text-center text-background bg-foreground p-2 rounded-md text-sm font-medium hover:bg-foreground/90 transition-colors"
-                                >
-                                    Contratar Agora
-                                </PricingButton>
-                            </CardFooter>
-                        </Card>
-
-                        {/* Ferramenta de Coleta */}
-                        <Card className="flex flex-col w-full border-neutral-700">
-                            <CardHeader className="border-b border-border">
-                                <span className="text-muted-foreground">COLETA ENTERPRISE</span>
-                                <CardTitle className="text-muted-foreground text-2xl">Google Maps</CardTitle>
-                                <CardDescription>
-                                    Ferramenta de coleta via Google Maps por cidade e segmento
-                                </CardDescription>
-                            </CardHeader>
-                            <CardContent className="pt-6 space-y-3">
-                                <div className="mb-4">
-                                    <div className="text-3xl font-bold">R$ 997/ano</div>
-                                    <div className="text-sm text-muted-foreground">API paga pelo usuário</div>
-                                </div>
-                                <div className="flex items-center gap-2">
-                                    <Zap className="w-4 h-4 fill-primary text-primary" />
-                                    <p>Busca por cidade e segmento</p>
-                                </div>
-                                <div className="flex items-center gap-2">
-                                    <Zap className="w-4 h-4 fill-primary text-primary" />
-                                    <p>Dados completos de contato</p>
-                                </div>
-                                <div className="flex items-center gap-2">
-                                    <Zap className="w-4 h-4 fill-primary text-primary" />
-                                    <p>Exportação em planilhas</p>
-                                </div>
-                                <div className="flex items-center gap-2">
-                                    <Zap className="w-4 h-4 fill-primary text-primary" />
-                                    <p>Consultas ilimitadas</p>
-                                </div>
-                                <div className="flex items-center gap-2">
-                                    <Zap className="w-4 h-4 fill-primary text-primary" />
-                                    <p>Suporte prioritário</p>
-                                </div>
-                                <div className="flex items-center gap-2">
-                                    <Zap className="w-4 h-4 fill-primary text-primary" />
-                                    <p>Uso ilimitado por 1 ano</p>
-                                </div>
-                            </CardContent>
-                            <CardFooter className="mt-auto">
-                                <PricingButton
-                                    planName="Google Maps"
-                                    href="https://wa.me/5515991615085?text=Olá! Tenho interesse na ferramenta Google Maps"
+                                    href="#contato"
                                     className="w-full text-center text-background bg-foreground p-2 rounded-md text-sm font-medium hover:bg-foreground/90 transition-colors"
                                 >
                                     Contratar Agora
@@ -346,7 +295,7 @@ const HomePage = () => {
                             O que nossos clientes dizem
                         </h2>
                         <p className="text-muted-foreground mt-6">
-                            Veja como a YamiDev capacita negócios de todos os tamanhos. Aqui está o que pessoas reais estão dizendo
+                            Veja como a Firestack capacita negócios de todos os tamanhos. Aqui está o que pessoas reais estão dizendo
                         </p>
                     </div>
                 </Container>
@@ -413,11 +362,11 @@ const HomePage = () => {
                                 Da Ideia ao Lançamento <br /> Mais Rápido do Que Nunca
                             </h2>
                             <p className="text-muted-foreground mt-6 max-w-md mx-auto">
-                                Construa sua presença digital com as soluções inteligentes e completas da YamiDev
+                                Construa sua presença digital com as soluções inteligentes e completas da Firestack
                             </p>
                             <Button variant="white" className="mt-6" asChild>
-                                <Link href="https://wa.me/5515991615085?text=Olá! Quero começar minha jornada digital">
-                                    Começar gratuitamente
+                                <Link href="#contato">
+                                    Falar com um Especialista
                                     <ArrowRight className="w-4 h-4 ml-2" />
                                 </Link>
                             </Button>
@@ -455,12 +404,12 @@ const HomePage = () => {
                     <div id="contato" className="max-w-md mx-auto text-start md:text-center scroll-mt-28 md:scroll-mt-32">
                         <SectionBadge title="Contato" />
                         <h2 className="text-3xl lg:text-4xl font-semibold mt-6">Fale com a gente</h2>
-                        <p className="text-muted-foreground mt-6">Preencha o formulário abaixo e abraremos uma conversa no WhatsApp com seus dados.</p>
+                        <p className="text-muted-foreground mt-6">Preencha o formulário abaixo para enviar seus dados diretamente para nossa central de leads.</p>
                     </div>
                 </Container>
                 <Container className="flex items-center justify-center">
                     <div className="w-full max-w-3xl py-8 mx-auto">
-                        {/* Contact form opens WhatsApp with the collected message */}
+                        {/* Contact form sends lead directly to API */}
                         <ContactForm />
                     </div>
                 </Container>

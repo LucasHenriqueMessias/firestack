@@ -115,7 +115,7 @@ export const reviews = [
     {
         name: "Maria Silva",
         username: "@maria_empreende",
-        body: "A YamiDev transformou completamente minha presença digital. Minhas vendas aumentaram 300% desde o lançamento!",
+        body: "A Firestack transformou completamente minha presença digital. Minhas vendas aumentaram 300% desde o lançamento!",
     },
     {
         name: "Carlos Santos",

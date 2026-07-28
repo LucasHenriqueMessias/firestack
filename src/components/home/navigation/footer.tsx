@@ -15,25 +15,18 @@ const Footer = () => {
                 <div className="flex flex-col items-start justify-start md:max-w-[200px]">
                     <div className="flex items-start">
                         <Image
-                            src="/icons/sem-background.png"
-                            alt="YamiDev Símbolo"
-                            width={40}
-                            height={40}
-                            className="w-10 h-10 object-contain"
-                        />
-                        <Image
-                            src="/icons/nome.png"
-                            alt="YamiDev Nome"
-                            width={160}
-                            height={40}
-                            className="ml-1 h-10 object-contain hidden sm:block"
+                            src="/icons/logo-completa.png"
+                            alt="Firestack"
+                            width={270}
+                            height={75}
+                            className="h-[60px] w-auto object-contain"
                         />
                     </div>
                     <p className="text-muted-foreground mt-4 text-sm text-start">
                         Transformando ideias em experiências digitais
                     </p>
                     <span className="mt-4 text-neutral-200 text-sm flex items-center">
-                        Feito pela YamiDev com
+                        Feito pela Firestack com
                         <Heart className="w-3.5 h-3.5 ml-1 fill-primary text-primary" />
                     </span>
                 </div>
@@ -69,27 +62,22 @@ const Footer = () => {
                         </div>
                         <div className="mt-10 md:mt-0 flex flex-col">
                             <h3 className="text-base font-medium text-white">
-                                Integrations
+                                Redes & Contato
                             </h3>
                             <ul className="mt-4 text-sm text-muted-foreground">
                                 <li className="">
-                                    <Link href="" className="hover:text-foreground transition-all duration-300">
-                                        Facebook
-                                    </Link>
-                                </li>
-                                <li className="mt-2">
-                                    <Link href="" className="hover:text-foreground transition-all duration-300">
+                                    <Link href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" className="hover:text-foreground transition-all duration-300">
                                         Instagram
                                     </Link>
                                 </li>
                                 <li className="mt-2">
-                                    <Link href="" className="hover:text-foreground transition-all duration-300">
-                                        Twitter
+                                    <Link href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" className="hover:text-foreground transition-all duration-300">
+                                        LinkedIn
                                     </Link>
                                 </li>
                                 <li className="mt-2">
-                                    <Link href="" className="hover:text-foreground transition-all duration-300">
-                                        LinkedIn
+                                    <Link href="https://wa.me/" target="_blank" rel="noopener noreferrer" className="hover:text-foreground transition-all duration-300 font-semibold text-primary">
+                                        WhatsApp
                                     </Link>
                                 </li>
                             </ul>
@@ -147,7 +135,7 @@ const Footer = () => {
 
             <div className="mt-8 border-t border-border/40 pt-4 md:pt-8 md:flex md:items-center md:justify-between w-full">
                 <p className="text-sm text-muted-foreground mt-8 md:mt-0">
-                    &copy; {new Date().getFullYear()} Yami - Todos os Direitos Reservados.
+                    &copy; {new Date().getFullYear()} Firestack - Todos os Direitos Reservados.
                 </p>
             </div>
 

@@ -86,7 +86,7 @@ const AboutUs = () => {
                             <div className="space-y-6 text-muted-foreground leading-relaxed">
                                 <p className="text-base">
                                     Tudo começou com uma simples pergunta: &ldquo;Como podemos tornar a tecnologia mais acessível 
-                                    para quem realmente precisa?&rdquo; A partir dessa inquietação, nasceu a <strong className="text-foreground">YamiDev</strong>, 
+                                    para quem realmente precisa?&rdquo; A partir dessa inquietação, nasceu a <strong className="text-foreground">Firestack</strong>, 
                                     um projeto dedicado a criar soluções web modernas e eficientes para quem busca 
                                     profissionalizar seu negócio no mundo digital.
                                 </p>

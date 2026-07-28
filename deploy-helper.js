@@ -29,12 +29,6 @@ const nextConfig = {
   distDir: 'out',
   trailingSlash: true,
   basePath: '',
-  async exportPathMap() {
-    return {
-      '/': { page: '/' },
-      '/404': { page: '/404' },
-    };
-  },
 };
 
 export default nextConfig;`;

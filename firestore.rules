@@ -1,0 +1,26 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Regras de segurança para a coleção "leads"
+    match /leads/{leadId} {
+      // Permite que qualquer visitante envie um lead (criação pública para formulário Inbound)
+      allow create: if request.resource.data.tenant_id is string
+                    && request.resource.data.name is string
+                    && request.resource.data.phone is string
+                    && request.resource.data.email is string
+                    && request.resource.data.source == 'site_inbound'
+                    && request.resource.data.status == 'novo'
+                    && request.resource.data.created_at is string;
+                    
+      // Bloqueia leitura, atualização e exclusão públicas para proteger os dados dos leads
+      allow read, update, delete: if false;
+    }
+    
+    // Regra padrão de bloqueio para o resto do banco de dados
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

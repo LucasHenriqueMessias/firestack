@@ -1,5 +1,15 @@
 {
   "projects": {
-    "default": "yamidev-aa25d"
-  }
+    "default": "firestack-bra"
+  },
+  "targets": {
+    "firestack-bra": {
+      "hosting": {
+        "firestack-main": [
+          "firestack-bra"
+        ]
+      }
+    }
+  },
+  "etags": {}
 }

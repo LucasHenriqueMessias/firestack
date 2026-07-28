@@ -12,24 +12,17 @@ const Navbar = async () => {
     // const user = await currentUser();
 
     return (
-    <header className="px-4 h-16 sticky top-0 inset-x-0 w-full bg-background/40 backdrop-blur-lg border-b border-border z-50">
+    <header className="px-4 h-20 sticky top-0 inset-x-0 w-full bg-background/40 backdrop-blur-lg border-b border-border z-50">
             <Container reverse>
                 <div className="flex items-center justify-between h-full mx-auto md:max-w-screen-xl">
                     <div className="flex items-start">
                         <Link href="/" className="flex items-center gap-3">
                             <Image
-                                src="/icons/sem-background.png"
-                                alt="YamiDev Símbolo"
-                                width={40}
-                                height={40}
-                                className="w-10 h-10 object-contain -mt-1"
-                            />
-                            <Image
-                                src="/icons/nome.png"
-                                alt="YamiDev Nome"
-                                width={80}
-                                height={80}
-                                className="w-20 h-20 object-contain hidden sm:block -mt-1"
+                                src="/icons/logo-completa.png"
+                                alt="Firestack"
+                                width={270}
+                                height={75}
+                                className="h-[54px] w-auto object-contain"
                             />
                         </Link>
                     </div>
@@ -54,8 +47,8 @@ const Navbar = async () => {
                                     <SheetHeader>
                                         <div className="flex items-center justify-between">
                                             <div className="flex items-center gap-3">
-                                                <Image src="/icons/simbolo-sem-fundo.png" alt="YamiDev" width={36} height={36} className="w-9 h-9" />
-                                                <span className="font-semibold">YamiDev</span>
+                                                    <Image src="/icons/simbolo-sem-fundo.png" alt="Firestack" width={36} height={36} className="w-9 h-9" />
+                                                    <span className="font-semibold">Firestack</span>
                                             </div>
                                         </div>
                                     </SheetHeader>
@@ -67,7 +60,7 @@ const Navbar = async () => {
                                     </nav>
                                     <SheetFooter className="mt-6">
                                         <div className="flex flex-col gap-3 w-full">
-                                            <Link href="https://wa.me/5515991615085?text=Olá! Quero começar minha jornada digital" className={buttonVariants({ size: "default", className: "w-full text-center" })}>
+                                            <Link href="#contato" className={buttonVariants({ size: "default", className: "w-full text-center" })}>
                                                 Começar agora
                                             </Link>
                                         </div>
@@ -88,7 +81,7 @@ const Navbar = async () => {
                             </>
                         )} */}
                        
-                        <Link href="https://wa.me/5515991615085?text=Olá! Quero começar minha jornada digital" className={buttonVariants({ size: "sm", className: "hidden md:flex" })}>
+                        <Link href="#contato" className={buttonVariants({ size: "sm", className: "hidden md:flex" })}>
                             Começar agora
                         </Link>
                     </div>
